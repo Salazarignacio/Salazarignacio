@@ -4,7 +4,7 @@
 
 Construyo aplicaciones de gestión para comercios de punta a punta: la API REST, la base de datos, el frontend y el deploy. Estudio la Tecnicatura Universitaria en Programación en la UTN.
 
-🔎 **Disponible para trabajar full time.** [LinkedIn](https://www.linkedin.com/in/ignacio-salazar)
+🔎 **Disponible para trabajar full time.** [LinkedIn](https://www.linkedin.com/in/ignacio-salazar-381697236/)
 
 ---
 
